@@ -675,7 +675,7 @@ function yunyi_download_render_shortcode($atts) {
     <?php if ($has_download_items) { ?>
       <div class="downloadType">
         <?php foreach ($items as $item) { ?>
-          <div class="item" data-platform="<?php echo esc_attr($item["value"]); ?>" role="button" tabindex="0">
+          <div class="item" data-platform="<?php echo esc_attr($item["value"]); ?>" tabindex="0">
             <img class="icon" src="<?php echo esc_url($item["icon"]); ?>" alt="<?php echo esc_attr($item["label"]); ?>" />
             <div class="text"><?php echo esc_html($item["label"]); ?></div>
             <span class="current">本机</span>

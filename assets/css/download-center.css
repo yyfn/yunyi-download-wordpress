@@ -122,6 +122,16 @@
   transform: translateY(-3px);
 }
 
+/* 下载入口焦点样式：去掉鼠标点击时的默认黑色外边框，保留键盘可见性 */
+.yunyi-download .downloadType .item:focus {
+  outline: none;
+}
+
+.yunyi-download .downloadType .item:focus-visible {
+  outline: 2px solid #ff6b6b;
+  outline-offset: 4px;
+}
+
 .yunyi-download .downloadType .item.active {
   border-color: #ff6b6b;
   box-shadow: 0 25px 35px rgba(255, 107, 107, 0.2);
