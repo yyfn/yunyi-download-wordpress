@@ -1,0 +1,63 @@
+/* 下载中心设置容器：用于单套配置卡片 */
+.yunyi-download-config {
+  background: #ffffff;
+  border: 1px solid #dcdcde;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 24px;
+}
+
+/* 配置组容器：用于多列布局 */
+.yunyi-download-config__groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+/* 单个分组卡片：用于平台分类 */
+.yunyi-download-group {
+  flex: 1 1 320px;
+  border: 1px solid #e2e4e7;
+  border-radius: 8px;
+  padding: 12px 14px 8px;
+  background: #f9fafb;
+}
+
+/* 分组标题：用于平台名称 */
+.yunyi-download-group h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* 删除按钮行：用于分隔按钮区域 */
+.yunyi-download-config > p {
+  margin-top: 8px;
+}
+
+/* 默认微信提示图容器：用于展示默认图片 */
+.yunyi-download-default-tip {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 1px dashed #d0d7de;
+  border-radius: 6px;
+  background: #000000;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 默认微信提示图标题：用于标识默认图 */
+.yunyi-download-default-tip__label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* 默认微信提示图图片：用于图片预览 */
+.yunyi-download-default-tip img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
